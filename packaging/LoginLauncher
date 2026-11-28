@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+app="$(cd "$(dirname "$0")/../.." && pwd)"
+exec /usr/bin/open -g -a "$app" --args --background
